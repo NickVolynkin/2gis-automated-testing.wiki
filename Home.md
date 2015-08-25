@@ -3,5 +3,5 @@
 
 Тест-комплекты:
 
-* [Поведение указателя карты на неоднозначных объектах](mpbao/map pointer behaviour on ambiguous objects.md)
-    * [mpbao-01](mpbao/mpba0-01.md)
+* [Поведение указателя карты на неоднозначных объектах](map-pointer-behaviour-on-ambiguous-objects)
+    * [mpbao-01](mpbao-01)
