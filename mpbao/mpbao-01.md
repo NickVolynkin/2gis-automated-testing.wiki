@@ -25,7 +25,7 @@
     
 На карте это выглядит так. Если точка другая (даже в пределах того же здания) — это баг.
 
-[[mpbao/Novosibirsk-Glavny-zheleznodoroshny-vokzal.png]]
+[[Novosibirsk-Glavny-zheleznodoroshny-vokzal.png]]
 
 ## История изменений
 
