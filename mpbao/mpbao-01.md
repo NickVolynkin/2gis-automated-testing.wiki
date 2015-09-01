@@ -31,11 +31,25 @@
 
 -->
     
-На карте это выглядит так (масштаб 16). Если точка другая (даже в пределах того же здания) — это баг.
+На карте это выглядит так (масштаб `16`). Если точка другая (даже в пределах того же здания) — это баг.
 
-[[Novosibirsk-Glavny-zheleznodoroshny-vokzal.png]]
+[//]:[[Novosibirsk-Glavny-zheleznodoroshny-vokzal.png]]
 
-Для автоматизированных тестов: должен быть `<div>`, содержащий `style="transform: translate3d(847px, 133px, 0px); z-index: 583;"` 
+**Для автоматизированных тестов:**
+
+ должен быть `<div>` следующего вида.
+
+    <div class="leaflet-marker-icon map__marker
+        leaflet-zoom-animated leaflet-interactive _general_mushroom _czar" 
+        tabindex="0" 
+        style="transform: translate3d(847px, 133px, 0px); z-index: 583;">
+    </div>
+    
+* `_czar ` определяет основной (красный) маркер.
+* `translate3d(847px, 133px, 0px)` это *постоянные* координаты маркера внутри карты для масштаба `16`. Проверять нужно оба этих значения.
+* значение `z-index` будет *изменяться* при перемещении по карте.
+
+
 
 ## История изменений
 
