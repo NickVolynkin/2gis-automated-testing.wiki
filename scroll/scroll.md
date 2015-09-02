@@ -4,14 +4,14 @@
 
 Важно: тесты нужно выполнять на средней скорости:
 
-[[slightly-more-than-a-half-slow.png]]
+[[/slightly-more-than-a-half-slow.png]]
 
 
 На момент написания этого документа на странице есть баг. Элемент, который должен отображать дату, показывает сообщение об ошибке:
 
     <span id="dashboard-datetime">Invalid date</span>
     
-[[scroll/scroll.png]]
+[[/scroll/scroll.png]]
     
     
 Тест-комплект состоит из единственного автотеста на Selenium IDE, проверяющего вышеописанный баг ([ссылка на репозиторий](https://github.com/NickVolynkin/2gis-selenium-ide))
