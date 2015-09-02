@@ -6,7 +6,7 @@
 
     <span id="dashboard-datetime">Invalid date</span>
     
-[[scroll.png]]
+[[scroll/scroll.png]]
     
     
 Тест-комплект состоит из единственного автотеста на Selenium IDE, проверяющего вышеописанный баг ([ссылка на репозиторий](https://github.com/NickVolynkin/2gis-selenium-ide))
