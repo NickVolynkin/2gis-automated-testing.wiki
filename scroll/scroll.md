@@ -7,3 +7,4 @@
 [[scroll.png]]
     
     
+Тест-комплект существует только в форме автоматизированных тест-кейсов для Selenium IDE ([ссылка на репозиторий](https://github.com/NickVolynkin/2gis-selenium-ide/tree/master/scroll))
