@@ -1,6 +1,6 @@
 ## Задача 1.
 
-[Реализовать конечный автомат состояний льва](https://github.com/NickVolynkin/2gis-lion)
+[Реализовать конечный автомат состояний льва.](https://github.com/NickVolynkin/2gis-lion)
 
 ## Задача 2.
 
