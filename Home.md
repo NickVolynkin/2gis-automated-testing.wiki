@@ -6,7 +6,7 @@
 В процессе создания тест-комплектов были обнаружены 4 бага — по одному на каждый комплект. Описания тест-комплектов содержат по меньшей мере краткую инструкцию для воспроизводства бага вручную, также он воспроизводится одним или несколькими тест-кейсами.
 
 * Поведение указателя карты на неоднозначных объектах. Реализован как:
-    * [План и тест-кейсы для мануального тестирования](leaflet-marker-behaviour-on-ambiguous-objects).
+    * [План тестирования в свободной форме](leaflet-marker-behaviour-on-ambiguous-objects).
     * [Автотесты](https://github.com/NickVolynkin/2gis-automated-testing/blob/master/src/test/java/io/github/nickvolynkin/dgis/LeafletMarkerTests.java). (Selenium Webdriver и JUnit)
 * [Поиск объекта с помощью синонимов названия](synonyms) (Selenium IDE)
 * [Данные на странице /scroll](scroll) (Selenium IDE)
