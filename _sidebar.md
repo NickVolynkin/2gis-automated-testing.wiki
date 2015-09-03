@@ -10,15 +10,20 @@
 
 ### Задача 3.
 
-* Selenium IDE
-    * [Поиск объекта с помощью синонимов названия](synonyms)
-    * [Данные на странице /scroll](scroll)
-    * [Тесты ⎆](https://github.com/NickVolynkin/2gis-selenium-ide)
-* Selenium Webdriver + JUnit
-    * [Поведение указателя карты на неоднозначных объектах](leaflet-marker-behaviour-on-ambiguous-objects)
-    * [Тесты ⎆](https://github.com/NickVolynkin/2gis-automated-testing)
-* Фреймворк для Selenium Webdriver:
-    * [Документация](framework)
-    * [Javadocs ⎆](http://nickvolynkin.github.io/2gis-automated-testing/)
-    * [Исходный код ⎆](https://github.com/NickVolynkin/2gis-automated-testing)
+Selenium IDE
+
+* [Поиск объекта с помощью синонимов названия](synonyms)
+* [Данные на странице /scroll](scroll)
+* [Тесты ⎆](https://github.com/NickVolynkin/2gis-selenium-ide)
+
+Selenium Webdriver + JUnit
+
+* [Поведение указателя карты на неоднозначных объектах](leaflet-marker-behaviour-on-ambiguous-objects)
+* [Тесты ⎆](https://github.com/NickVolynkin/2gis-automated-testing)
+
+Фреймворк для Selenium Webdriver:
+
+* [Документация](framework)
+* [Javadocs ⎆](http://nickvolynkin.github.io/2gis-automated-testing/)
+* [Исходный код ⎆](https://github.com/NickVolynkin/2gis-automated-testing)
 
