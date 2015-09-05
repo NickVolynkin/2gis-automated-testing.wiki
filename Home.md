@@ -26,9 +26,9 @@
 
 Тесты на Selenium IDE
 
-* [Поиск объекта с помощью синонимов названия](synonyms)
-* [Данные на странице /scroll](scroll)
-* [Исходный код обоих комплектов ⎆](https://github.com/NickVolynkin/2gis-selenium-ide)
+* [Поиск объекта с помощью синонимов названия](synonyms),
+* [Данные на странице /scroll](scroll),
+* [Исходный код обоих комплектов ⎆](https://github.com/NickVolynkin/2gis-selenium-ide).
 
 Тесты на Selenium Webdriver и JUnit
 
